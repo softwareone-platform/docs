@@ -6,13 +6,13 @@ description: Manage who receives your email notifications
 
 Recipients are the users and groups who receive notification emails for a category.
 
-Categories group related notification events. When a category is enabled, and an event is triggered, the assigned recipients receive the email notification.
+Categories group related notification events. When a category is enabled and an event is triggered, the assigned recipients receive the email notification.
 
 If a category is disabled, its recipients do not receive notification emails. To manage categories, see [Enable or disable categories](enable-or-disable-categories.md).
 
 ### Add recipients
 
-To add recipients to a category:
+Admins can add recipients to a category. To add recipients:
 
 1. Go to **Settings** > **Notifications**.
 2. Select the **Subscribers** tab, then select the category you want to update. For example, select **Orders** for order-related notifications.

@@ -2,6 +2,20 @@
 
 This page includes the latest enhancements, fixes, and new features in the Microsoft CSP extension.
 
+## Release Date: 12 November 2026 <a href="#release-date-november-2026" id="release-date-november-2026"></a>
+
+### Enhanced Self-Service CSP-to-CSP Transfers
+
+SoftwareOne Marketplace now supports self-service CSP-to-CSP subscription transfers.&#x20;
+
+When creating a request to transfer subscriptions, you can now select the transfer type and provide the required transfer details directly in Marketplace, including the customer email, current partner information, and target product types to transfer.
+
+After you submit the request, your current CSP partner must approve it within 30 days. If no action is taken within this period, the request expires. You can track your transfer request's progress on the **Order details** page in Marketplace.
+
+For details on how to transfer subscriptions, see [Subscription transfers](../products-and-programs/microsoft-nce/subscription-transfers/) and [Transfer CSP subscriptions to SoftwareOne](../products-and-programs/microsoft-nce/subscription-transfers/transfer-csp-subscriptions-to-softwareone.md).
+
+***
+
 ## Release Date: 7 October 2026 <a href="#release-date-7-october-2026" id="release-date-7-october-2026"></a>
 
 ### Enhanced Subscription Renewal Experience
@@ -202,7 +216,7 @@ The SoftwareOne Marketplace supports the following subscription transfer scenari
 * **EA to CSP** - Transfer subscriptions from an Enterprise Agreement to CSP (direct or indirect Microsoft business agreements).
 * **Microsoft Direct (MCA) to CSP** - Transfer subscriptions from Microsoft Direct (MCA) to the CSP model.
 
-To learn about the transfer process, see [How to transfer Microsoft subscriptions to SoftwareOne](faqs/how-to-transfer-microsoft-subscriptions-to-softwareone.md).
+To learn about the transfer process, see [Can I transfer Microsoft subscriptions to SoftwareOne](faqs/how-to-transfer-microsoft-subscriptions-to-softwareone.md).
 
 ***
 
@@ -214,7 +228,7 @@ In this release, we have updated the CSP extension to comply with the updated Mi
 
 To align with Microsoft’s requirements, the Marketplace Platform now automatically verifies whether the MCA has been accepted. If the acceptance is pending, the order details page provides instructions on how to complete the process. Once the MCA is accepted, the platform automatically detects the acceptance and resumes order processing.
 
-To learn more, see [Microsoft Customer Agreement (MCA)](../products-and-programs/microsoft-customer-agreement-mca.md) and [Review and accept the MCA](/broken/pages/ornpg4RgtOGZXxraVRt6).
+To learn more, see [Microsoft Customer Agreement (MCA)](../products-and-programs/microsoft-customer-agreement-mca.md).
 
 ***
 

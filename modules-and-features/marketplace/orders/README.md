@@ -2,7 +2,7 @@
 
 An order represents a transaction that starts, changes, or ends a service in Marketplace.
 
-Orders are created under an agreement, and a single agreement can contain multiple orders. The Marketplace supports the following types of orders:
+Orders are created under an agreement, and a single agreement can contain multiple orders. Marketplace supports the following types of orders:
 
 * **Purchase order** – Created when you buy a new product or service by establishing a new agreement.
 * **Change order** – Used to modify an existing subscription, such as adding or removing licenses.
@@ -11,7 +11,7 @@ Orders are created under an agreement, and a single agreement can contain multip
 * **Suspend order** – Created by SoftwareOne to temporarily pause an active subscription without terminating it. The subscription configuration, data, and contractual terms are retained.
 * **Resume order** – Created by SoftwareOne to reactivate a suspended subscription and restore service access using the existing subscription configuration.
 
-Marketplace orders move through various states from creation to completion. The available actions depend on the current state of the order. For more information, see [Order states](order-states.md).
+Marketplace orders move through various states from creation to completion, such as processing, querying, suspended, and more. For more information on these states, see [Order states](order-states.md).
 
 ### Orders page
 

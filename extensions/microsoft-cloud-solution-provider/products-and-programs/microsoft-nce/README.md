@@ -39,7 +39,7 @@ The current license quantity remains committed for the rest of the subscription 
 
 If you no longer need the subscription, you can disable automatic renewal and allow it to expire at the end of the current commitment term.&#x20;
 
-For the latest policy information, see the Microsoft [New Commerce Experience cancellation policy](https://learn.microsoft.com/en-us/partner-center/customers/new-commerce-cancellation-policy).
+For the latest policy information, see the [Microsoft New Commerce Experience cancellation policy](https://learn.microsoft.com/en-us/partner-center/customers/new-commerce-cancellation-policy).
 
 {% hint style="info" %}
 The cancellation and license reduction rules described on this page apply to Microsoft NCE subscriptions. [Perpetual software](../perpetual-software.md) follows different return policies.&#x20;

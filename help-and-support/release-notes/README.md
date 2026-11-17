@@ -6,6 +6,10 @@ description: >-
 
 # Release notes
 
+{% content-ref url="release-notes-v5.10.md" %}
+[release-notes-v5.10.md](release-notes-v5.10.md)
+{% endcontent-ref %}
+
 {% content-ref url="release-notes-v5.9.md" %}
 [release-notes-v5.9.md](release-notes-v5.9.md)
 {% endcontent-ref %}

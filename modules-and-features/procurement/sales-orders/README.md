@@ -12,20 +12,21 @@ A sales order is created after you have accepted a [sales quote](../sales-quotes
 
 The **Sales orders** page provides a consolidated view of your organization's purchasing activities.
 
-To open the page, select **Procurement** > **Sales orders** from the main menu.&#x20;
+To open the page, select **Procurement** > **Sales orders**.&#x20;
 
-<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/sales-order.png" alt=""><figcaption><p align="center">The Sales Orders page displaying a list of orders and their details.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/sales-order.png" alt=""><figcaption><p align="center">The <strong>Sales orders</strong> page showing a list of sales orders and their details.</p></figcaption></figure></div>
 
-On the sales orders page, you can view various details for each sales order, including the order ID, creation date, estimated sales price, current status, and more. If you are familiar with our legacy systems, you can conveniently **switch to classic view** to see the details using our legacy interface.&#x20;
+On the **sales orders** page, you can view various details for each sales order, including the order ID, creation date, estimated sales price, current status, and more.&#x20;
 
-You can also select a sales order to view detailed information organized across several tabs. The information available includes:
+If you are familiar with our legacy systems, you can conveniently **switch to classic view** to see the details using our legacy interface.&#x20;
+
+Additionally, you can select a sales order to open the sales order details page and view detailed information, including:
 
 * Line item details, such as quantities, unit prices, and tax calculations.
 * Addresses for **Sell To**, **Ship To**, **Bill To**, and **License To**.
 * Details about the software publisher.
-* A brief description and reference links for the specific items ordered.
-* An **Attachments** tab for official sales order PDFs.
-* The **Details** tab, which shows backend system information and synchronization status.
+* Description and reference links for the specific items ordered.
+* Attachments including sales order PDFs.
 
 ### Related topics
 

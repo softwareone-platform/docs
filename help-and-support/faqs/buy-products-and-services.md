@@ -4,7 +4,7 @@ The Marketplace purchase wizard simplifies ordering by guiding you through each 
 
 There are two ways to launch the wizard, depending on whether you are creating a purchase or a change order. You can either start the wizard by selecting a product on the **Products** page or by selecting **Buy more** on the **agreement details** page.
 
-<div data-with-frame="true"><figure><img src="../../.gitbook/assets/purchase-wizard.png" alt=""><figcaption><p>Use the Purchase Wizard to place an order.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="/broken/files/4O7BzjoV91CmjC7iglIF" alt=""><figcaption><p>Use the Purchase Wizard to place an order.</p></figcaption></figure></div>
 
 ### Layout and navigation
 

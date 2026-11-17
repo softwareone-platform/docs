@@ -10,15 +10,23 @@ It consolidates key product details and supporting resources in one location, ma
 
 ### View product profiles
 
-To open the **Product profiles** page, select **Catalog** > **Product profiles** from the main menu.
+To view product profiles:
 
-The page displays product profile cards and filters in the left sidebar. You can select a card to open the full profile and view details.&#x20;
+1. Go to **Catalog** > **Product profiles**.
+2. Select the licensee selector, and then choose the licensee you want to browse products for.
 
-<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/product-profile.png" alt=""><figcaption><p>A list of Product Profiles in the SoftwareOne Marketplace.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/image (36).png" alt=""><figcaption><p>Product profiles available to the selected licensee.</p></figcaption></figure></div>
+
+3. Browse the product profiles available to the selected licensee.
+4. Select a product profile card to open the full profile and view its details.
+
+You can change the selected licensee at any time to view product profiles available to another licensee. The page also includes filters that you can use to narrow the displayed product profiles.
 
 ### Filter product profiles
 
-Use filters to narrow the list of available profiles. You can combine multiple filters to refine your search. Available filters include:
+Use filters to narrow the list of available profiles. You can combine multiple filters to refine your search.&#x20;
+
+Available filters include:
 
 * **Category** – Filter by specific software categories, such as Accounting, Human Resources, Content Management Systems, and more.
 * **Industry** – Filter by business sectors or markets, such as Education, Hospitality, and more.

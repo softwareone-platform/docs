@@ -6,9 +6,9 @@ description: Customize the global notification email settings in the Marketplace
 
 The **Settings** tab allows account admins to configure settings, including the sender name and the content within the email footer. The settings apply to all notification emails.
 
-### Customize settings
+### Customize notification settings
 
-To configure settings:
+To customize  settings:
 
 1. Go to **Settings** > **Notifications**.
 2. Select the **Settings** tab.

@@ -164,7 +164,7 @@ The purchase wizard contains guided steps to submit an order. After you have ide
 2. Review the product details.
 3. Select **Buy now** to start the purchase wizard starts.
 
-<div data-with-frame="true"><figure><img src="../../.gitbook/assets/purchase-wizard.png" alt=""><figcaption><p>The purchase wizard contains guided steps to place an order.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="/broken/files/4O7BzjoV91CmjC7iglIF" alt=""><figcaption><p>The purchase wizard contains guided steps to place an order.</p></figcaption></figure></div>
 
 </details>
 

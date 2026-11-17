@@ -6,6 +6,10 @@ description: Find answers to some of the commonly asked questions.
 
 ### Orders, agreements, and billing
 
+{% content-ref url="how-do-credit-limits-work-in-marketplace.md" %}
+[how-do-credit-limits-work-in-marketplace.md](how-do-credit-limits-work-in-marketplace.md)
+{% endcontent-ref %}
+
 {% content-ref url="what-billing-models-does-marketplace-support-for-items.md" %}
 [what-billing-models-does-marketplace-support-for-items.md](what-billing-models-does-marketplace-support-for-items.md)
 {% endcontent-ref %}

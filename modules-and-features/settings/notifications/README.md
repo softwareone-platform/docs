@@ -6,7 +6,7 @@ description: Learn about notifications in the Marketplace Platform.
 
 The **Notifications** page lets account administrators manage account-level email alerts.&#x20;
 
-These email alerts may include events, such as order updates, subscription changes, invoice activity, and more. Admins can use the **Notifications** page to:
+These email alerts may include events such as order updates, subscription changes, invoice activity, and more. Admins can use the **Notifications** page to:
 
 * View a list of all notification messages.
 * Review categories and configure recipients.
@@ -64,4 +64,8 @@ To manage recipients, open a category from **Notifications** > **Subscribers**, 
 
 {% content-ref url="edit-notification-settings.md" %}
 [edit-notification-settings.md](edit-notification-settings.md)
+{% endcontent-ref %}
+
+{% content-ref url="manage-reminder-notifications.md" %}
+[manage-reminder-notifications.md](manage-reminder-notifications.md)
 {% endcontent-ref %}

@@ -1,12 +1,14 @@
 # Sales quotes
 
-The **Sales Quotes** page under **Procurement** allows you to create a new quote and manage your existing quotes.&#x20;
+The **Sales quotes** page shows your quotes in our legacy interface.&#x20;
 
-### Creating a new quote and converting it to an order
+From this page, you can create new quotes and manage your existing quotes.
+
+### Create a quote and convert it to an order
 
 To create a quote and convert it to an order:
 
-1. From the main menu, navigate to **Procurement** > **Products**.
+1. Go to **Procurement** > **Products**.
 2. On the Products page, search for the product to buy and select it from the list.&#x20;
 3. On the **Product Detail** page, review the product information. If needed, change the **Buying for** information, then select **Add to Cart**. A confirmation message is displayed.
 4. Select **Go to Shopping Cart** in the confirmation message or navigate directly to your shopping cart (**Procurement** > **Cart**).

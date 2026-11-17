@@ -26,7 +26,7 @@ On the product details page, select **Buy now**.
 
 The purchase flow starts automatically and guides you through each step.
 
-<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/purchase-wizard.png" alt="Purchase wizard showing the guided steps to place an order"><figcaption><p>Use the purchase wizard to complete and submit your order.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="/broken/files/4O7BzjoV91CmjC7iglIF" alt="Purchase wizard showing the guided steps to place an order"><figcaption><p>Use the purchase wizard to complete and submit your order.</p></figcaption></figure></div>
 {% endstep %}
 
 {% step %}

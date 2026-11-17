@@ -10,11 +10,11 @@ Marketplace agreements can include one or more subscriptions. Each subscription 
 
 The **Agreements** page displays a list of your agreements and allows you to manage them.
 
-To open the page, choose **Marketplace** > **Agreements** from the main menu.&#x20;
+To open the page, choose **Marketplace** > **Agreements**.&#x20;
 
 <div data-with-frame="true"><figure><img src="../../../.gitbook/assets/agreements_page.png" alt=""><figcaption><p>Use the Agreements page to view and manage agreements.</p></figcaption></figure></div>
 
-On the agreements page, you can view various details for an agreement, including the agreement ID, entities (such as buyers and sellers) for the agreement, estimated agreement value, status, and more.&#x20;
+On the agreements page, you can view details, such as the agreement ID, entities including the buyer and seller, estimated agreement value, status, and more.&#x20;
 
 You can also select an agreement to view detailed information organized across several tabs. The information available includes a list of entitlements, assets, and subscriptions, file attachments and certificates, and more. For details, see [View agreements](view-agreements.md).
 

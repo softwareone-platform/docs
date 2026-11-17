@@ -22,6 +22,6 @@ To view or download agreement files:
 2. Select the required agreement.&#x20;
 3. On the agreement details page, select the **Attachments** tab.&#x20;
 
-<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/orders_attachments_tab.png" alt=""><figcaption><p>Use the Attachments tab to view and download files.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/orders_attachments_tab.png" alt=""><figcaption><p>Use the <strong>Attachments</strong> tab to view and download files.</p></figcaption></figure></div>
 
 4. Select the file name in the **Reference** column to download it to your system.&#x20;
