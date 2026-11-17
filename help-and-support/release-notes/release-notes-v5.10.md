@@ -28,7 +28,7 @@ tags:
 
 **Release Date: 12 November 2026**
 
-We are happy to announce the v5.10 release of the SoftwareOne Marketplace. This release contains several new features and improvements.
+We are pleased to announce the v5.10 release of the SoftwareOne Marketplace, bringing new functionality to the platform.
 
 ### Scheduled Reminder Notifications
 
