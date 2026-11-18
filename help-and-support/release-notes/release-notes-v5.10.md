@@ -46,8 +46,8 @@ A new licensee selector is now available across the [Catalog](../../modules-and-
 
 Global search results aren't filtered by the selected licensee, so they can return products and items that aren't available to that licensee. If you open an unavailable product, Marketplace displays a message indicating that the product isn't available to the selected licensee.
 
-### Microsoft CSP Extension Updates
+### Export Data from Grids&#xD;
 
-The SoftwareOne Marketplace CSP extension now supports self-service CSP-to-CSP subscription transfers.&#x20;
+You can now export data directly from grids using the **Export** option in the grid toolbar. When exporting, you can also choose your preferred format, such as CSV or XLSX.&#x20;
 
-You can now select the transfer type and provide the required transfer details directly in Marketplace. For details, see the [CSP extension release notes](../../extensions/microsoft-cloud-solution-provider/additional-resources/release-notes.md).
+Once your file is ready, Marketplace displays a confirmation message. You can download the file by selecting **Download** in the message. For details, see [Customize the data grid](../../marketplace-platform/getting-started/customize-the-data-grid.md).

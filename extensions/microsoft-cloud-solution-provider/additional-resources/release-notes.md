@@ -2,20 +2,6 @@
 
 This page includes the latest enhancements, fixes, and new features in the Microsoft CSP extension.
 
-## Release Date: 12 November 2026 <a href="#release-date-november-2026" id="release-date-november-2026"></a>
-
-### Enhanced Self-Service CSP-to-CSP Transfers
-
-SoftwareOne Marketplace now supports self-service CSP-to-CSP subscription transfers.&#x20;
-
-When creating a request to transfer subscriptions, you can now select the transfer type and provide the required transfer details directly in Marketplace, including the customer email, current partner information, and target product types to transfer.
-
-After you submit the request, your current CSP partner must approve it within 30 days. If no action is taken within this period, the request expires. You can track your transfer request's progress on the **Order details** page in Marketplace.
-
-For details on how to transfer subscriptions, see [Subscription transfers](../products-and-programs/microsoft-nce/subscription-transfers/) and [Transfer CSP subscriptions to SoftwareOne](../products-and-programs/microsoft-nce/subscription-transfers/transfer-csp-subscriptions-to-softwareone.md).
-
-***
-
 ## Release Date: 7 October 2026 <a href="#release-date-7-october-2026" id="release-date-7-october-2026"></a>
 
 ### Enhanced Subscription Renewal Experience

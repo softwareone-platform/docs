@@ -81,7 +81,27 @@ The **Columns** selector also contains options to adjust the column width. These
 
 If the data in the grid has changed, you can refresh the data to make sure you are working with the latest data at all times. Use the <img src="../../.gitbook/assets/refresh_24dp_5F6368_FILL0_wght400_GRAD0_opsz24.png" alt="<svg xmlns=&#x22;http://www.w3.org/2000/svg&#x22; height=&#x22;24px&#x22; viewBox=&#x22;0 -960 960 960&#x22; width=&#x22;24px&#x22; fill=&#x22;#5f6368&#x22;><path d=&#x22;M121-280v-400q0-33 23.5-56.5T201-760h559q33 0 56.5 23.5T840-680v400q0 33-23.5 56.5T760-200H201q-33 0-56.5-23.5T121-280Zm79 0h133v-400H200v400Zm213 0h133v-400H413v400Zm213 0h133v-400H626v400Z&#x22;/></svg>" data-size="line">**Refresh** option to fetch the latest data from the system.
 
-<div data-with-frame="true"><figure><img src="../../.gitbook/assets/Refresh.png" alt=""><figcaption><p>Use the Refresh option to manually refresh the table.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/Refresh.png" alt=""><figcaption><p>Use <strong>Refresh</strong> to manually refresh the table.</p></figcaption></figure></div>
+
+### Export data
+
+The **Export** option allows you to export data in a CSV or XLSX format.&#x20;
+
+<div data-with-frame="true"><figure><img src="../../.gitbook/assets/image (37).png" alt=""><figcaption><p>Use <strong>Export</strong> to download data into CSV or XLSX formats.</p></figcaption></figure></div>
+
+The exported file reflects your current grid view:
+
+* Only records that match your active filters are included in the file.
+* Records are sorted in the same order as they appear in the grid.
+* Only visible columns are exported, in the same order as they are displayed on the screen.
+
+If you want to include a hidden column in the export, show it in the grid before exporting. For details, see [Manage columns](customize-the-data-grid.md#manage-columns).
+
+To export data:
+
+1. Apply the filters, sorting, and column settings you need.
+2. Select **Export**, then choose **CSV** or **XLSX**.
+3. When your file is ready, Marketplace displays a confirmation message. Select **Download** in the message to download the file.
 
 ### Change default rows per page
 
