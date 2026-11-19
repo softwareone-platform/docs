@@ -82,7 +82,7 @@ You can now upgrade an active Adobe subscription to a higher product partway thr
 * Apply a flexible discount code. The code that gives you the lowest price is pre-selected, you can choose another or enter your own, and you see the discounted price straight away.
 * Review the effect on both subscriptions, and your estimated renewal cost, before you submit
 
-Upgrades aren't available while you have a renewal in place, such as seats renewed early or a planned anniversary renewal. After an early renewal, upgrades are available again 30 days later. The wizard explains this if it applies.
+Upgrades aren't available while you have a renewal in place, such as seats renewed early or a planned anniversary renewal. After an early renewal, upgrades are available again on your original anniversary date. The wizard explains this if it applies.
 
 Prices shown in the wizard are estimates. The final amount appears on your next bill.
 

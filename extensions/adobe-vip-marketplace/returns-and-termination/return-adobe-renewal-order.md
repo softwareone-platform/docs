@@ -8,7 +8,7 @@ You can return all of a renewal order within 14 days of the renewal by placing a
 
 A termination returns every license on the subscription. It only works if all of them came from the renewal or from orders placed after it. To return only part of a renewal, reduce the subscription's quantity instead. For more details, see [Reduce Adobe license quantity](../manage-subscriptions/reduce-adobe-license-quantity.md).
 
-Licenses must not be in use. For more details, see [Returns and termination](./).
+For more details, see [Returns and termination](./).
 
 ### Prerequisites
 

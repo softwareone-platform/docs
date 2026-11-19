@@ -23,7 +23,7 @@ You cannot place change, configuration, or termination orders on the day before 
 
 ### Returns
 
-You can return any number of licenses that you bought or renewed in the last 14 days, as long as they aren't in use. You don't have to return a whole order.
+You can return any number of licenses that you bought or renewed in the last 14 days. You don't have to return a whole order.
 
 * To return **part** of a subscription, reduce its quantity with a change order. For more details, see [Reduce Adobe license quantity](../manage-subscriptions/reduce-adobe-license-quantity.md).
 * To return **all** of a subscription, terminate it. For more details, see [Terminate and return Adobe licenses](terminate-and-return-adobe-licenses.md) and [Cancel Adobe agreement](cancel-adobe-agreement.md).
