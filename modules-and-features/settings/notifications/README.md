@@ -65,7 +65,3 @@ To manage recipients, open a category from **Notifications** > **Subscribers**, 
 {% content-ref url="edit-notification-settings.md" %}
 [edit-notification-settings.md](edit-notification-settings.md)
 {% endcontent-ref %}
-
-{% content-ref url="manage-reminder-notifications.md" %}
-[manage-reminder-notifications.md](manage-reminder-notifications.md)
-{% endcontent-ref %}

@@ -36,8 +36,6 @@ To help you stay informed about upcoming renewals and other important events, So
 
 These reminders are sent automatically based on predefined intervals configured by SoftwareOne. For example, you might receive a renewal reminder 28 days before the subscription renewal date and again 7 days before renewal.&#x20;
 
-Reminders are enabled by default. However, administrators can disable them under **Settings** > **Notifications** > **Reminders**. For details, see [Manage reminder notifications](../../modules-and-features/settings/notifications/manage-reminder-notifications.md).
-
 To receive renewal reminders, you must be a recipient in the **Renewals** notification category under **Settings** > **Notifications** > **Subscriber**. If you aren't a recipient, contact your administrator. For details, see [Configure recipients](../../modules-and-features/settings/notifications/configure-recipients.md).
 
 ### Browse the Catalog by Licensee
