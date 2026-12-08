@@ -6,29 +6,54 @@ description: >-
 
 # Release notes
 
+## Release Date: 7 December 2026
+
+### Country price lists for South Korea, Türkiye, Brazil, and India
+
+Adobe now offers dedicated price lists in USD for South Korea, Türkiye, Brazil, and India.&#x20;
+
+Previously, these countries used the regional price lists for Asia Pacific, Eastern Europe, and Latin America. As a result:
+
+* New global customer deployments in these countries now use the corresponding country price list, so prices follow Adobe's pricing for that country.
+* Existing deployment agreements in these countries will transition to the relevant country price list on their anniversary date.
+* Prices remain in USD, with no changes to the billing process.
+
+### Adobe account screening process
+
+Adobe now screens every new customer account against government restricted party lists before the account can be used.&#x20;
+
+When you place an order that creates a new Adobe account in the SoftwareOne Marketplace, the following process occurs:
+
+* While Adobe reviews the account, your order remains in **Processing** status and shows a **Screening** message indicating the account is under review. You don't need to take any action. Once Adobe completes its review, your order continues automatically, regardless of how long it takes.
+* If Adobe blocks the account, SoftwareOne is notified, and the order fails with a message explaining the reason.&#x20;
+
+This new process replaces the previous one where orders either waited without explanation or failed with a generic error.
+
+***
+
 ## Release Date: 19 October 2026
 
 ### Return any number of seats (partial returns)
 
 You can now return any number of the Adobe seats you bought or renewed in the last 14 days. Returns are no longer limited to whole order lines.
 
-* Reduce seats by exactly the amount you need, and get a credit for exactly that
-* Your credit uses the price in effect when your return is processed, which may differ from the price you originally paid
-* Your renewal quantity is updated to match, so returned seats aren't renewed
+* Reduce seats by exactly the amount you need, and get a credit for exactly that.
+* Your credit uses the price in effect when your return is processed, which may differ from the price you originally paid.
+* Your renewal quantity is updated to match, so returned seats aren't renewed.
 
 If you reduce by more seats than you bought or renewed in the last 14 days, or the product doesn't support partial returns, the reduction applies at your anniversary date instead.
 
 This gives you more flexibility to adjust your Adobe seats as your needs change.
 
-### The best discount for your orders, applied automatically
+### Flexible discount improvements
 
-We've improved how flexible discount codes are applied when you buy Adobe products, add seats, or renew late.
+We've made the following improvements to how flexible discount codes are applied when you buy Adobe products, add seats, or renew late:
 
-* The SoftwareOne Marketplace finds the discount codes you're eligible for and applies the one that gives you the lowest price
+* SoftwareOne Marketplace finds the discount codes you're eligible for and applies the one that gives you the lowest price.
 * Each code is confirmed with Adobe before your order is placed. If a code can't be applied, the next best one is used.
 * Only codes Adobe confirms are applied to your order. If Adobe doesn't confirm any of your eligible codes, the order goes ahead without a discount.
 
-There's nothing you need to do. This helps you get the best available price on every order.
+No action is needed from your side. This enhancement helps you get the best available price on every order.
 
 ***
 
@@ -38,7 +63,7 @@ There's nothing you need to do. This helps you get the best available price on e
 
 Your Adobe agreement now lists the flexible discount codes available to you, including codes set up specifically for you. To see them, open the agreement, select the **Adobe** tab, then select **Discounts**.
 
-* See each code's discount, validity dates and the orders it applies to
+* See each code's discount, validity dates, and the orders it applies to
 * Check whether a code has already been redeemed
 * Reusable codes you've already used stay listed for as long as they still apply. After a reusable code's end date, it's offered only to customers who already hold it.
 

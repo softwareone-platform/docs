@@ -4,9 +4,9 @@ description: Find common error messages and how to resolve them.
 
 # Common error messages
 
-You can find the error messages you might see when you order, change, renew, or return Adobe licenses, and how to resolve them. This helps you fix the problem and place your order again.
+This page lists the error messages you might see when ordering, changing, renewing, or returning Adobe licenses, along with guidance on how to resolve them.&#x20;
 
-Messages are grouped by the task you were doing. Parts of a message in angle brackets, such as `<field>`, are replaced with your own details. Some error codes are used for more than one message, so look for the message text rather than the code.
+Parts of a message in angle brackets, such as `<field>`, are replaced with your own details. Note that some error codes are used for more than one message, so look for the message text rather than the code.
 
 ### Setting up an account or placing an order
 
@@ -95,6 +95,16 @@ Messages are grouped by the task you were doing. Parts of a message in angle bra
 **Cause** – An item on your order isn't set up for Adobe orders in the SoftwareOne Marketplace, so the order cannot continue.
 
 **Resolution** – Remove the item from the order and place the order again. If you need that item, contact SoftwareOne.
+
+</details>
+
+<details>
+
+<summary>"Account creation failed during screening as part of Adobe's ongoing trade compliance program. Please contact your SoftwareOne representative." (VIPM0060)</summary>
+
+**Cause** – Adobe blocked the new account during its trade compliance screening. The account cannot be used, and the order has failed.
+
+**Resolution** – [Contact support](../../help-and-support/contact-support.md). Include the order ID in your support case.
 
 </details>
 
