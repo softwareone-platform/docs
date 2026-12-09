@@ -24,18 +24,12 @@ To transfer a subscription from another CSP partner to SoftwareOne:
    4.  Select **Partner transfer (CSP to CSP)**. Select **Next**.&#x20;
 
        <div data-with-frame="true"><figure><img src="../../../../../.gitbook/assets/csp-csp-transfer.png" alt=""><figcaption><p>Choose <strong>Partner transfer (CSP to CSP)</strong> to move your eligible subscriptions to SoftwareOne.</p></figcaption></figure></div>
-   5.  Provide the required transfer information, then select **Next**:
-
-       <div data-with-frame="true"><figure><img src="../../../../../.gitbook/assets/csp-csp-transfer-1.png.png" alt=""><figcaption><p>Provide the details required to process the CSP-to-CSP subscription transfer.</p></figcaption></figure></div>
-
-
-
-       1. **Existing domain name** – Enter your existing primary domain name (for example, `yourdomain.onmicrosoft.com`).
-       2. **Company name** – Enter your company name.
-       3. **Customer email** – Enter the email address associated with the subscriptions being transferred.
-       4. **Current partner name** –  Enter the name of your current CSP partner.
-       5. **Current partner Microsoft ID** – Enter the Microsoft Partner ID associated with your current CSP partner. Your current CSP partner can find this ID in their Microsoft Partner tenant by navigating to **Account settings** and selecting **Azure AD profile**.
-       6. **Target product types** – Select the products and subscription types that you want to transfer to SoftwareOne.
+   5. Provide the required transfer information, then select **Next**:
+      1. **Company name** – Enter your company name.
+      2. **Customer email** – Enter the email address associated with the subscriptions being transferred.
+      3. **Current partner name** –  Enter the name of your current CSP partner.
+      4. **Current partner Microsoft ID** – Enter the Microsoft Partner ID associated with your current CSP partner. Your current CSP partner can find this ID in their Microsoft Partner tenant by navigating to **Account settings** and selecting **Azure AD profile**.
+      5. **Target product types** – Select the products and subscription types that you want to transfer to SoftwareOne.
    6. Enter the support contact details, and choose a support language. Select **Next**.
    7. The **Items** step includes a **Transfer Request** line item, which is required to initiate and process the transfer. Do not remove this item. Select **Next**.
    8. Provide any optional information, such as additional IDs or order notes, and select **Next**.

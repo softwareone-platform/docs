@@ -20,13 +20,13 @@ On the **sales orders** page, you can view various details for each sales order,
 
 If you are familiar with our legacy systems, you can conveniently **switch to classic view** to see the details using our legacy interface.&#x20;
 
-Additionally, you can select a sales order to open the sales order details page and view detailed information, including:
+Additionally, you can select a sales order to open its details page and view detailed information, including:
 
 * Line item details, such as quantities, unit prices, and tax calculations.
 * Addresses for **Sell To**, **Ship To**, **Bill To**, and **License To**.
 * Details about the software publisher.
 * Description and reference links for the specific items ordered.
-* Attachments including sales order PDFs.
+* Attachments, including sales order PDFs.
 
 ### Related topics
 

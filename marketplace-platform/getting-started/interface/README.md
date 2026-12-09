@@ -74,7 +74,10 @@ For more details, see the [Spotlight widget](spotlight-widget.md).
 
 <summary>Chat</summary>
 
-The chat icon displays the number of unread messages. Select **View all** to open the [Chat page](../../../modules-and-features/chat/) containing your list of chats.
+The icon gives you quick access to your recent messages and the latest posts in your newsfeed. The panel has two sections:
+
+* **Chats** – Shows your unread messages. Select **View all** to open the Chat page containing your list of chats.
+* **Newsfeed** – Shows new posts. Select **View all** to open your newsfeed.
 
 </details>
 
@@ -110,9 +113,9 @@ For more details, see [Spotlight widget](spotlight-widget.md).
 
 <summary>News and updates widget</summary>
 
-The **News and updates** widget shows recent product announcements and video guides.
+The **News and updates** widget shows recent product announcements and video guides, and new posts from the newsfeeds you're subscribed to.
 
-Each item includes a short description, a publish date, and links to related guidance. You can watch videos directly in the platform or [YouTube](https://www.youtube.com/@MarketplacePlatform).
+Each item includes a short description, a publish date, and links to related guidance. You can watch videos directly on the platform or go to [YouTube](https://www.youtube.com/@MarketplacePlatform). To manage the newsfeeds you follow, see [View and manage newsfeeds](../../../modules-and-features/chat/view-newsfeeds.md).
 
 </details>
 

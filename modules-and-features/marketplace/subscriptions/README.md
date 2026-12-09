@@ -2,7 +2,7 @@
 
 A subscription refers to the ongoing service provisioned under the terms and conditions of an agreement. In the SoftwareOne Marketplace, subscriptions are mapped to agreements, and each agreement can contain several subscriptions.&#x20;
 
-You can order and manage subscriptions through self-service in the platform. This includes ordering additional licenses, terminating subscriptions, managing automatic renewal, and more.&#x20;
+You can order new subscriptions and manage them through self-service. For example, you can add licenses, terminate subscriptions, manage automatic renewal, and more.
 
 ### Subscription models
 
@@ -56,7 +56,7 @@ To open the page, choose **Marketplace** > **Subscriptions** from the main menu.
 
 <div data-with-frame="true"><figure><img src="../../../.gitbook/assets/subscriptions_page (1).png" alt=""><figcaption><p>Use the <strong>Subscriptions</strong> page to view and manage subscriptions. </p></figcaption></figure></div>
 
-On the subscriptions page, you can view various details for a subscription, including the subscription ID, linked entities (such as buyers and sellers), the estimated subscription value, status, and more.&#x20;
+On the **Subscriptions** page, you can view details, such as the subscription ID, entities (such as buyers and sellers), estimated value, status, and more.&#x20;
 
 You can also select a subscription to view detailed information organized across several tabs. The information available includes your entitlements, orders, a record of events or logs for the subscription, and more. For more details, see [View subscriptions](view-subscriptions.md).
 
@@ -64,6 +64,10 @@ You can also select a subscription to view detailed information organized across
 
 {% content-ref url="subscription-states.md" %}
 [subscription-states.md](subscription-states.md)
+{% endcontent-ref %}
+
+{% content-ref url="scheduled-subscriptions.md" %}
+[scheduled-subscriptions.md](scheduled-subscriptions.md)
 {% endcontent-ref %}
 
 {% content-ref url="view-subscriptions.md" %}
@@ -93,3 +97,4 @@ You can also select a subscription to view detailed information organized across
 {% content-ref url="configure-auto-renewal-for-multiple-subscriptions.md" %}
 [configure-auto-renewal-for-multiple-subscriptions.md](configure-auto-renewal-for-multiple-subscriptions.md)
 {% endcontent-ref %}
+

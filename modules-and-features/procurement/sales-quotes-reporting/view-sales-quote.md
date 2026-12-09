@@ -10,7 +10,7 @@ This topic describes how to view all sales quotes in your account, as well as de
 
 To view your sales quotes:
 
-1. Go to **Procurement** > **Sales quotes reporting**.&#x20;
+1. Go to **Procurement** > **Sales quotes reporting**.
 2. View the list of sales quotes displayed on the page.
 3. Review properties, such as the quote ID, quote creation date, quote expiry date, estimated sales price, and more.
 
@@ -18,9 +18,9 @@ To view your sales quotes:
 
 ### View sales quote details <a href="#subscription-details" id="subscription-details"></a>
 
-On the **sales quote details** page, you can view detailed information for a sales quote. The information is categorized logically across several tabs, so you have immediate access to the data you need.
+On the sales quote details page, you can view detailed information for a sales quote.&#x20;
 
-To view details for a sales quote:
+To view details:
 
 1. Go to **Procurement** > **Sales quotes reporting**.&#x20;
 2. (Optional) Use filters to find the required sales quote.

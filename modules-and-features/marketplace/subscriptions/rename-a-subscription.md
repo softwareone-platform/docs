@@ -1,5 +1,5 @@
 ---
-description: Rename your active or updating subscriptions.
+description: Rename your active, updating, or scheduled subscriptions.
 ---
 
 # Rename subscription

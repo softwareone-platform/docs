@@ -19,9 +19,6 @@ layout:
     visible: true
   anchors:
     visible: true
-tags:
-  - tag: new
-    primary: true
 ---
 
 # Release notes v5.10

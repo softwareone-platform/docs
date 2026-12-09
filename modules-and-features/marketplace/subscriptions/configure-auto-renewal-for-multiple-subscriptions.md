@@ -12,6 +12,7 @@ This allows you to update auto-renewal settings for several subscriptions at onc
 
 * The subscriptions must belong to the same agreement.
 * Some subscriptions may not be eligible for the requested auto-renewal change. Eligibility is validated during the order process.
+* Subscriptions in **Scheduled** status aren't eligible until they become active.
 
 ### Configure auto-renewal for multiple subscriptions
 

@@ -11,7 +11,7 @@ Subscriptions are linked to agreements, and the termination process depends on t
 * If the agreement includes multiple active subscriptions and you want to cancel all subscriptions, you must terminate the entire agreement by placing a termination order. For details, see [Terminate agreement](../agreements/terminate-agreements.md).&#x20;
 * If the agreement includes multiple active subscriptions and you want to cancel some but not all, you must place a termination order for each specific subscription.
 
-Only active subscriptions can be terminated. Additionally, submitting a termination order for a subscription doesn't guarantee termination. Termination orders are sent to the vendor, who decides the outcome.
+Only active or scheduled subscriptions can be terminated. Additionally, submitting a termination order for a subscription doesn't guarantee termination. Termination orders are sent to the vendor, who decides the outcome.
 
 ### Terminate a subscription
 
@@ -29,8 +29,8 @@ To terminate a subscription:
    3. **Review order** – Review the order details. When done, select **Place order**.
    4. **Summary** – Select **View order** to open the order details page or select **Close**.
 
-Once the termination order is submitted, the subscription status changes to **Terminating**, and the agreement status changes to **Updating**. This means that no other orders can be placed against the subscription until the termination order either completes or fails.
+Once the order is submitted, the subscription status changes to **Terminating**, and the agreement status changes to **Updating**. This means that no other orders can be placed against the subscription until the termination order completes.
 
-If the order is successfully processed, the subscription status changes to **Terminated**. All items are removed from the subscription, and the agreement either returns to **Active** if there are other active subscriptions or it moves to **Terminated** if no active subscriptions remain.
+If the order is successfully processed, the subscription status changes to **Terminated**. All items are removed from the subscription, and the agreement either returns to **Active** if there are other active or scheduled subscriptions or it moves to **Terminated**.
 
 If the order cannot be processed, both the subscription and the agreement revert to **Active**.

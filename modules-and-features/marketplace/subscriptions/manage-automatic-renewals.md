@@ -6,7 +6,9 @@ description: Update the automatic renewal settings for a subscription.
 
 In the SoftwareOne Marketplace, your subscriptions are renewed automatically to avoid any service interruptions.&#x20;
 
-If you don't want your subscription to renew automatically, you can disable auto-renewal if it's supported for your specific product. When auto-renewal is turned off, your subscription expires at the end of the commitment period or renewal date, and you are not billed after that.&#x20;
+If you don't want your subscription to renew automatically, you can disable auto-renewal. When auto-renewal is turned off, your subscription expires at the end of the commitment period or renewal date, and you are not billed after that.&#x20;
+
+For subscriptions in **Scheduled** status, auto-renewal changes are available only if the vendor allows it. So, you might not be able to change auto-renewal until the subscription becomes Active.
 
 ### Manage automatic renewal <a href="#h_01jey7dr4j22wpq7tv0kkq1yv3" id="h_01jey7dr4j22wpq7tv0kkq1yv3"></a>
 

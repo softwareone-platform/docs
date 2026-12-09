@@ -1,6 +1,5 @@
 ---
 description: Transfer your Microsoft subscriptions to SoftwareOne.
-hidden: true
 layout:
   width: default
   title:

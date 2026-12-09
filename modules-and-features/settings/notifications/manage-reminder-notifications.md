@@ -1,7 +1,3 @@
----
-hidden: true
----
-
 # Manage reminder notifications
 
 Reminder notifications help you stay informed about important events, such as subscription renewals and expirations.&#x20;

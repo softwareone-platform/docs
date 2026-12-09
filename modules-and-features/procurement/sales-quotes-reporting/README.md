@@ -4,9 +4,7 @@ description: Review your sales quotes and act on them.
 
 # Sales quotes reporting
 
-The **Sales quotes** module gives you real-time visibility of the quotes we prepare for you and lets you act on them directly in the Marketplace.
-
-Each sales quote shows its status and expiry date. When a quote is ready, you can place an order, request changes, or reject it.
+The **Sales quotes** module gives you real-time visibility of the quotes we prepare for you and lets you act on them directly in the Marketplace. Each sales quote shows its status, expiry date, and other details.&#x20;
 
 ### Sales quotes reporting page
 
@@ -14,9 +12,9 @@ The **Sales quotes reporting** page is your central location for viewing and man
 
 To open the page, go to **Procurement** > **Sales quotes reporting**.
 
-<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/sales-quotes-reporting.png" alt=""><figcaption><p align="center">The <strong>Sales quotes</strong> page showing real time statuses along with expiration dates and total values.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/sales-quotes-reporting.png" alt=""><figcaption><p align="center">The <strong>Sales quotes</strong> <strong>reporting</strong> page showing real time statuses along with expiration dates and total values.</p></figcaption></figure></div>
 
-On the **Sales quotes** page, you can view each sales quote's details, including the quote ID, creation and expiry dates, estimated sales price, and status.&#x20;
+On the **Sales quotes reporting** page, you can view each sales quote's details, including the quote ID, creation and expiry dates, estimated sales price, and status.
 
 If you are familiar with our legacy systems, you can conveniently **switch to classic view** to see the details using our legacy interface.
 
