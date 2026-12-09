@@ -30,7 +30,7 @@ To view statement details:
 
 4. Use these tabs on the statement details page:
 
-<table><thead><tr><th width="164">Tab</th><th>Description</th></tr></thead><tbody><tr><td><strong>Charges</strong></td><td>Shows the charges and subscriptions for the billing period.</td></tr><tr><td><strong>Attachments</strong></td><td>Shows the statement files you can open or download. For details, see <a href="../../marketplace/billing/statements/download-statements.md">Download statements</a>.</td></tr><tr><td><strong>Details</strong></td><td>Shows reference fields, additional IDs, and timestamps.</td></tr><tr><td><strong>Audit trail</strong></td><td>Shows the statement activity history. For details, see <a href="../../settings/audit-trail.md">Audit trail</a>.</td></tr></tbody></table>
+<table><thead><tr><th width="164">Tab</th><th>Description</th></tr></thead><tbody><tr><td><strong>Charges</strong></td><td>Shows the charges and subscriptions for the billing period.</td></tr><tr><td><strong>Attachments</strong></td><td>Shows the statement files you can open or download. For details, see <a href="../../marketplace/billing/statements/download-statements.md">Download statements</a>.</td></tr><tr><td><strong>Details</strong></td><td>Shows reference fields, additional IDs, and timestamps, and the invoice profile used for the invoice, with its purchase order and additional information. For more details, see <a href="../invoices/understand-invoice-profile-references.md">Understand invoice profile references</a>.</td></tr><tr><td><strong>Audit trail</strong></td><td>Shows the statement's activity history. For details, see <a href="../../settings/audit-trail.md">Audit trail</a>.</td></tr></tbody></table>
 
 ### Review statement charges
 
@@ -44,4 +44,3 @@ To review charges on a statement:
 2. Select the **Charges** tab.
 3. Review the individual charges and related subscriptions.
 4. To open more information for a charge, select **View details** in the **Actions** column.
-

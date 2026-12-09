@@ -41,16 +41,21 @@ The product details page provides information about the selected product, includ
 
 To start a purchase, open the product details page and select **Buy now**.
 
-The guided purchase flow takes you through the information required to place the order. Depending on the product, this can include:
+The guided purchase flow takes you through the information required to place the order. Depending on the product, this includes:
 
 * Agreement selection
 * Licensee information
 * Item selection
+* Details, including invoice profile selection
 * Order review
 
-Follow the steps to provide the required information and review the order before submitting it.&#x20;
+During the **Details** step, you must select an invoice profile for the buyer associated with the agreement.
 
-<div data-with-frame="true"><figure><img src="../../.gitbook/assets/purchase-wizard.png" alt=""><figcaption><p>Complete the required steps in the purchase wizard.</p></figcaption></figure></div>
+If an invoice profile is already linked to the licensee, it's selected by default. You can select another invoice profile belonging to the same buyer.
+
+The selected invoice profile is linked to the agreement and determines which billing references appear on its invoices. Selecting a different profile doesn't change the invoice profile linked to the licensee.
+
+If the buyer doesn't have an invoice profile, you must create one before continuing with the order. For details, see [Create invoice profiles](../settings/invoice-profiles/create-invoice-profile.md). For information about how invoice profile references appear on invoices and what happens when you update them, see [Understand invoice profile references](../billing/invoices/understand-invoice-profile-references.md).
 
 ### Related topics
 

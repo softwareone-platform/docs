@@ -78,3 +78,7 @@ The following image shows a usage-based subscription where the estimated value i
 {% content-ref url="view-and-download-attachments.md" %}
 [view-and-download-attachments.md](view-and-download-attachments.md)
 {% endcontent-ref %}
+
+{% content-ref url="add-or-update-invoice-profile.md" %}
+[add-or-update-invoice-profile.md](add-or-update-invoice-profile.md)
+{% endcontent-ref %}

@@ -8,10 +8,10 @@ The **Additional Client ID** field is a reference number associated with an agre
 
 It is provided when an order is placed and, if included, appears in this field. If no number is entered at the time of ordering, you can add it manually later.&#x20;
 
-This reference is shown on your invoices as the **PO number** to help you match them for billing and invoicing purposes.&#x20;
+If the agreement has no invoice profile, this reference is shown on your invoices as the **PO number**. Once the agreement is linked to an invoice profile, the invoice shows the profile's purchase order instead. For more details, see [Understand invoice profile references](../../billing/invoices/understand-invoice-profile-references.md).
 
 {% hint style="info" %}
-If the number exceeds 20 characters, only the first 16 characters are shown on the invoice, followed by 3 dots (...). For more information, see [Understand your billing documents.](../../billing/understand-your-billing-documents/)
+The invoice shows up to 20 characters. For more information, see [Understand your billing documents.](../../billing/understand-your-billing-documents/)
 {% endhint %}
 
 ### Add or update the additional client ID

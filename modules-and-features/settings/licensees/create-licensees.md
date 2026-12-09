@@ -8,9 +8,15 @@ In the SoftwareOne Marketplace, you must select a licensee when creating a new a
 
 Account administrators can create new licensees and map them to the appropriate buyer and seller entities within the account.
 
-### Create a licensee
+### Before you begin
 
-Before creating a licensee, ensure that your account contains buyers and sellers. Also, make sure that you have the licensee's first and last name and email address.
+Before creating a licensee, ensure that:
+
+* Your account contains buyers and sellers.&#x20;
+* You have the licensee's required details, including their name.
+* The buyer has at least one active invoice profile, if you want to assign a default invoice profile.
+
+### Create a licensee
 
 To create a new licensee:
 
@@ -26,7 +32,12 @@ To create a new licensee:
    2. **Buyers** – Choose the buyer for your transactions. You can link a licensee to one buyer only. Select **Next**.
    3. **Sellers** – Choose the SoftwareOne entity that will facilitate transactions. Select **Next**.
    4. **Address** – Choose the licensee's address. You can use the same address as that of the buyer or provide a new one by selecting **Create a new licensee address**.&#x20;
-   5. **Overview** – Review the details, then select **Add**.&#x20;
-   6. **Summary** – Select **View details** to open the licensee details page or select **Close**.
+   5. **Invoice profile** – Select the invoice profile to be preselected when this licensee is used. This list includes all active invoice profiles associated with the licensee's buyer, and the buyer's default profile is already selected. To change it, choose a different profile. To continue without a default invoice profile, select **No default invoice profile**.
+   6. **Overview** – Review the details, then select **Add**.&#x20;
+   7. **Summary** – Select **View details** to open the licensee details page or select **Close**.
 
 The new licensee is created. You can select this licensee when ordering products through the Marketplace.
+
+{% hint style="info" %}
+Choosing a default invoice profile for the licensee does not add any references to your invoice. The invoice profile used for billing and invoicing is the one linked to the agreement. To update the invoice profile for the agreement, see [Add or update invoice profile](../../marketplace/agreements/add-or-update-invoice-profile.md).
+{% endhint %}

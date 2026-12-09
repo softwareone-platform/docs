@@ -57,8 +57,4 @@ After you have provided the number, it will be displayed on the invoice. To lear
 
 ### How do I update a purchase order number?
 
-If a recurring purchase order number needs updating or changing during the subscription term, you can do this by modifying the **Additional Agreement ID** in the agreement. This updated number will then be reflected in your next invoice.
-
-{% hint style="info" %}
-This option to update the PO number is available for the Adobe VIP Marketplace products only.
-{% endhint %}
+If a recurring purchase order number needs updating during the subscription term, edit the Purchase order in the invoice profile linked to the agreement. The next statement and its invoice show the new number. Statements we already created keep the earlier number.

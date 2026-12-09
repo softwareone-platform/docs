@@ -8,6 +8,8 @@ In the SoftwareOne Marketplace, a buyer is an organization that purchases produc
 
 Buyers are registered as legal entities in SoftwareOne's ERP system and are the recipients of invoices issued by SoftwareOne. All buyers are added to an account by SoftwareOne.
 
+Access to the **Buyers** page, including [Invoice profiles](../invoice-profiles/), requires the **Account Management** module to be enabled for the user's group.
+
 ### Buyers page
 
 The **Buyers** page lets account administrators view all buyers in the account. Administrators can also perform management tasks such as editing, enabling, or disabling a buyer.

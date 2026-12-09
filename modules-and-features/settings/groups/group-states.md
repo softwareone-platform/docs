@@ -8,7 +8,7 @@ A group represents a collection of users who share the same roles and permission
 
 A group can be in one of these states: **Active** or **Deleted**. The following diagram shows the transitions between these states:
 
-<figure><img src="../../../.gitbook/assets/state_diagram_groups.png" alt=""><figcaption><p>The state transition diagram of a group.</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/state_diagram_groups.png" alt=""><figcaption><p>The state transition diagram of a group.</p></figcaption></figure></div>
 
 The following table describes the different states:
 

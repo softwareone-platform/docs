@@ -4,7 +4,9 @@ description: Learn about managing your account settings as an administrator.
 
 # Settings
 
-Use Settings to manage account details, control access, configure notifications, and maintain buyers, licensees, and sellers.
+Use **Settings** to manage account details, control access, configure notifications, and maintain buyers, licensees, and sellers.
+
+To access the Account, Buyers, Licensees, and Sellers sections in **Settings**, users must belong to a group that has access to the **Account Management** module.
 
 ### &#x20;Settings topics
 

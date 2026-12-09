@@ -8,7 +8,7 @@ An API token allows you to authenticate requests to the [REST API](/broken/pages
 
 A token can be in one of these states: **Active**, **Disabled**, or **Deleted**. The following diagram shows the transitions between these states:
 
-<figure><img src="../../../.gitbook/assets/state_diagram_apiToken.png" alt=""><figcaption><p>The state transition diagram of an API token.</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/state_diagram_apiToken.png" alt=""><figcaption><p>The state transition diagram of an API token.</p></figcaption></figure></div>
 
 The following table describes the different states:
 

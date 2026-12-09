@@ -18,6 +18,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Invoices
@@ -56,4 +58,12 @@ You can also select an invoice ID to open its details. Use the detail view to re
 
 {% content-ref url="download-invoices.md" %}
 [download-invoices.md](download-invoices.md)
+{% endcontent-ref %}
+
+{% content-ref url="../../../billing/invoices/view-credit-memos-associated-with-an-invoice.md" %}
+[view-credit-memos-associated-with-an-invoice.md](../../../billing/invoices/view-credit-memos-associated-with-an-invoice.md)
+{% endcontent-ref %}
+
+{% content-ref url="../../../billing/invoices/understand-invoice-profile-references.md" %}
+[understand-invoice-profile-references.md](../../../billing/invoices/understand-invoice-profile-references.md)
 {% endcontent-ref %}
