@@ -6,10 +6,6 @@ description: Increase the number of licenses for your existing Adobe subscriptio
 
 You can increase the number of licenses in an Adobe subscription by placing a change order. This helps you add licenses as your team grows.
 
-{% embed url="https://vimeo.com/986323945/a268e0a35b" %}
-Watch a quick video guide describing how to increase licenses for an Adobe subscription.
-{% endembed %}
-
 ### Prerequisites
 
 Before increasing the number of licenses, ensure that both the agreement and subscription are active.

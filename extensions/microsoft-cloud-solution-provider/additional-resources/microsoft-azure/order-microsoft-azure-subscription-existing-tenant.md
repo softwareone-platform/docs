@@ -6,10 +6,6 @@ description: How to add an Azure subscription to an existing Azure tenant.
 
 This tutorial describes how you can order a subscription for Microsoft Azure by setting up a new agreement and connecting your existing tenant.&#x20;
 
-{% embed url="https://vimeo.com/985745743/ebef0c41c4" %}
-Watch this video guide explaining how to order Microsoft Azure subscription for an existing tenant.
-{% endembed %}
-
 ### Prerequisites <a href="#howtoorderamicrosoft365subscriptionforanexistingmicrosofttenant-prerequisites" id="howtoorderamicrosoft365subscriptionforanexistingmicrosofttenant-prerequisites"></a>
 
 Before starting this tutorial, make sure you have the following:

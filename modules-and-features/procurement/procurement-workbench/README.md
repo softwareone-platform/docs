@@ -4,7 +4,7 @@ description: >-
   quotes.
 ---
 
-# Procurement Workbench
+# Procurement workbench
 
 Procurement Workbench provides procurement users with a comprehensive set of features to manage software transactions.&#x20;
 
@@ -17,5 +17,3 @@ With Procurement Workbench, you can easily access all information related to you
 * Check items that are awaiting approval and view your open and overdue invoices.
 
 For more information, see [View and Manage Software Transactions](view-and-manage-software-transactions.md).
-
-{% embed url="https://vimeo.com/889168669" %}

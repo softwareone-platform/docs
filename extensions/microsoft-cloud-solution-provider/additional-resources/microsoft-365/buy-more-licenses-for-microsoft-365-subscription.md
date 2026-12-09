@@ -6,10 +6,6 @@ description: How to order additional licenses for a Microsoft 365 subscription.
 
 This tutorial explains how to order additional licenses for an existing Microsoft 365 subscription by submitting a change order.
 
-{% embed url="https://vimeo.com/985742107/1a72a8abed?share=copy" %}
-Watch this video guide explaining how to buy more licenses for an existing 365 subscription.
-{% endembed %}
-
 ### Prerequisites
 
 Ensure that the agreement you want to use is active.

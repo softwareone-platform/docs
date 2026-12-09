@@ -6,10 +6,6 @@ description: Add new Adobe products to your existing agreement.
 
 You can add new items to your existing Adobe VIP Marketplace agreement by placing a change order. This helps you add Adobe products without creating a new agreement.
 
-{% embed url="https://vimeo.com/986322109/4702c0b2f1" %}
-Watch a quick video guide how to order new Adobe items using an existing agreement.
-{% endembed %}
-
 ### Prerequisites
 
 Make sure the agreement you want to use is active.

@@ -34,10 +34,6 @@ To create a quick report:
 4. Review the report summary, name, and delivery method. Note that you can adjust the details and apply filters as needed.
 5. Select **Finish**. Your report is created, and a confirmation message is displayed.
 
-{% embed url="https://vimeo.com/889172885" %}
-Watch a quick video guide explaining how to create a Software Asset Inventory quick report.
-{% endembed %}
-
 ## Scheduled Reports
 
 The **Scheduled** tab displays the scheduled report configurations and allows you to edit, run, pause, resume, preview, and delete reports.&#x20;

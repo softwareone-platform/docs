@@ -4,12 +4,6 @@ A license agreement is a contract that outlines the conditions and terms under w
 
 Using the Client Portal's License Agreements module, you can easily view and manage your license agreements and gain visibility into the entitlement data associated with those agreements. You can also create alerts for true-ups, renewals, and expiring contracts.
 
-Watch the following video guide on how to work with license agreements:
-
-{% embed url="https://vimeo.com/901511253" %}
-Watch a quick video guide showing how to use license agreements.
-{% endembed %}
-
 ## Searching for your agreements
 
 The License Agreements page contains filters to help you find the agreement you want to view or manage. You can search using filters, including agreement or enrollment number, publisher, start/expiration date, status, and more.

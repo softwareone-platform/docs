@@ -10,10 +10,6 @@ This tutorial describes how you can order a Microsoft 365 subscription by creati
 
 When setting up a new agreement, you can either create a new Microsoft account or use an existing one. This tutorial focuses on how to set up a new Microsoft account.&#x20;
 
-{% embed url="https://vimeo.com/985743941/17387d808a?share=copy" %}
-Watch this video guide explaining how to order Microsoft 365 subscription for a new tenant.
-{% endembed %}
-
 ### Prerequisites <a href="#howtoorderamicrosoft365subscriptionforanexistingmicrosofttenant-prerequisites" id="howtoorderamicrosoft365subscriptionforanexistingmicrosofttenant-prerequisites"></a>
 
 Before starting this tutorial, make sure you have the following:

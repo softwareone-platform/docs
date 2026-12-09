@@ -6,10 +6,6 @@ description: Create a new agreement and Adobe account to start buying Adobe prod
 
 You can order an Adobe subscription by creating a new agreement and setting up a new Adobe account. This helps you start buying Adobe products through the SoftwareOne Marketplace.
 
-{% embed url="https://vimeo.com/986319438/c4d6c4113b?fe=sh&fl=pl" %}
-Watch a quick video guide showing how to order an Adobe subscription.
-{% endembed %}
-
 ### Prerequisites
 
 Before starting this tutorial, make sure you have the following:

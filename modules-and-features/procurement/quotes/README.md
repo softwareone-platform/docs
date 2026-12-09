@@ -18,7 +18,3 @@ To create a quote and convert it to an order:
 8. On the **Convert to Order** page, provide the PO numbers (mandatory). Optionally, you can add internal comments and reference information. Select **Convert to Order**.
 
 A confirmation message is displayed, and your order is created. You can download your order information as a PDF.
-
-{% embed url="https://vimeo.com/889160199" %}
-Watch a quick video guide showing how to create a quote and convert it to an order.
-{% endembed %}

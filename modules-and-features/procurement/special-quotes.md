@@ -1,4 +1,4 @@
-# Special Quotes
+# Special quotes
 
 Using Special Quotes, you can request pricing for products that are not listed in your catalog.
 
@@ -23,10 +23,6 @@ You can access the Special Quotes module by navigating to **Procurement** > **Sp
 </details>
 
 ### Creating a special quote  <a href="#createquote" id="createquote"></a>
-
-{% embed url="https://vimeo.com/889165949" %}
-Watch a quick video guide showing how to create a special quote.
-{% endembed %}
 
 To create a special quote:
 
