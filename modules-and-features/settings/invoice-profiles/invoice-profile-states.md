@@ -8,7 +8,7 @@ An invoice profile contains reference numbers that you want included on your Sof
 
 It is created in an **Active** state and remains in this state until you choose to **Disable** or Delete it.&#x20;
 
-<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/image (38) (1).png" alt=""><figcaption><p>The state transition diagram of an invoice profile.</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/state-diagram-invoice-profile.png" alt=""><figcaption><p>The state transition diagram of an invoice profile.</p></figcaption></figure></div>
 
 The following table describes each state:
 
