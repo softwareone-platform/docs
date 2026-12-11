@@ -1,22 +1,22 @@
 ---
-description: Add or update invoice profile for an agreement.
+description: Add or update the invoice profile for an agreement.
 ---
 
 # Add or update invoice profile
 
 Invoice profiles contain reference information, such as purchase order (PO) numbers, that appear on your invoices.
 
-Each Marketplace agreement must be associated with an invoice profile. This profile determines which references appear on the agreement's invoices.
+Each Marketplace agreement needs an invoice profile. This profile determines which references appear on the agreement's invoices. If an agreement doesn't have a linked profile, it shows a **Some information needed** message on the agreement details page, and new purchases are blocked until you add a profile to the agreement.
 
-From the agreement details page, you can view the associated invoice profile if it exists, add a profile to the agreement, or update the existing profile.
+Note that a buyer's [default invoice profile](../../settings/invoice-profiles/set-a-default-invoice-profile.md) isn't added to existing agreements automatically. You must add the profile to each agreement from the agreement details page.
 
 ### Before you begin
 
-Before adding or updating the profile, ensure the agreement is in the **Active** status.&#x20;
+Before adding or updating a profile, ensure the agreement is active.
 
 ### Add or update invoice profile for an agreement
 
-To add or update the invoice profile for an agreement:
+To add or update an invoice profile for an agreement:
 
 1. Go to **Marketplace** > **Agreements**.
 2. Select the required agreement.&#x20;

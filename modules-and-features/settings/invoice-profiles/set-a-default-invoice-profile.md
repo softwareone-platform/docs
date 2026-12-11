@@ -6,7 +6,11 @@ description: Choose which invoice profile is preselected for a buyer.
 
 In the Marketplace, each buyer can have one default invoice profile.&#x20;
 
-The default profile is automatically preselected when you need to choose a profile, for example, when placing an order. Setting a default is optional, but it saves you from selecting a profile each time.
+The default profile is automatically preselected when you need to choose it, for example, when placing an order. Setting a default is optional, but it saves you from selecting a profile each time.
+
+{% hint style="info" %}
+A default profile isn't added automatically to existing agreements. If an agreement doesn't have an invoice profile, a **Some information needed** message appears on the agreement details page. New purchases are blocked until you add a profile to the agreement or select one on each order. For details, see [Add or update invoice profile](../../marketplace/agreements/add-or-update-invoice-profile.md).
+{% endhint %}
 
 ### Before you begin
 
@@ -14,6 +18,7 @@ Before setting a default invoice profile, note the following:
 
 * You can set only an active invoice profile as the default.
 * You can't disable or delete a buyer's default invoice profile. To disable or delete it, first set another profile as the default.
+* Setting or changing the default doesn't change the profile on any existing agreement.
 
 ### Set a profile as the default
 

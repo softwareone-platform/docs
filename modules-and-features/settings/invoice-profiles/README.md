@@ -27,9 +27,9 @@ tags:
 
 # Invoice profiles
 
-An invoice profile is a profile that contains reference numbers you want on your SoftwareOne invoices. These references can include your purchase order number, cost center, department, or contract identifier.&#x20;
+An invoice profile contains reference numbers you want on your SoftwareOne invoices. These references can include your purchase order number, cost center, department, or contract identifier.&#x20;
 
-By creating a profile and setting these references once, you can reuse them across your agreements instead of re-entering them each time you place orders.
+You create a profile in the Marketplace and set these references once. This allows you to reuse those references across your agreements instead of re-entering them each time you place an order.&#x20;
 
 Invoice profiles allow you to:
 
@@ -38,25 +38,32 @@ Invoice profiles allow you to:
 * **Bill by segment** – Separate profiles enable you to maintain different references for various\
   departments, cost centres, or projects under the same buyer.
 
+### How invoice profiles work <a href="#how-invoice-profiles-work" id="how-invoice-profiles-work"></a>
+
+Invoice profiles are set up at the buyer level and then used by agreements and orders:
+
+* Profiles belong to buyers. Each buyer can have multiple invoice profiles, allowing you to keep separate references for different departments, cost centers, projects, or billing entities.&#x20;
+* Each agreement uses one profile. The profile assigned to an agreement determines which references appear on that agreement's invoices. You can assign a profile to an agreement, or select one when you place an order. For details on how to assign a profile to an agreement, see [Add or update invoice profile](../../marketplace/agreements/add-or-update-invoice-profile.md).
+* Some invoice profiles are created from the purchase order references on existing agreements. You can manage them the same way as profiles you create yourself.
+* You can set one default invoice profile for each buyer. The default is preselected whenever you need to choose a profile, for example, when you place an order. For details on how to set a default profile, see [Set a default invoice profile](set-a-default-invoice-profile.md).&#x20;
+
+{% hint style="info" %}
+Setting a default profile doesn't add it to your existing agreements. If an agreement doesn't have an invoice profile, a **Some information needed** message is displayed on the agreement's details page. New purchases on that agreement are blocked until you assign a profile to the agreement. For details, see [Add or update invoice profile](../../marketplace/agreements/add-or-update-invoice-profile.md).
+{% endhint %}
+
 ### Access invoice profile
 
-Invoice profiles are assigned to buyers. Each buyer can have multiple invoice profiles, allowing you to maintain separate references for different departments, cost centres, projects, or billing entities.
-
-To access invoice profiles, you must belong to a group that has access to the **Account Management** module. The **Account Management** module is also required to access buyer details under **Settings** > **Buyers**.
+To access invoice profiles, you must belong to a group that has access to the **Account Management** module. You also need this module to access **Settings** > **Buyers**.
 
 To view a buyer's invoice profile:
 
 1. Go to **Settings** > **Buyers**.&#x20;
 2. Select the relevant buyer.
-3. On the buyer details page, select the **Invoice profiles** tab.
-
-<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/invoice-profiles.png" alt=""><figcaption><p>Use the <strong>Invoice profiles</strong> tab to add, view, and manage profiles.</p></figcaption></figure></div>
+3. On the buyer details page, select the **Invoice profiles** tab.&#x20;
 
 On this tab, you can add a new invoice profile and manage existing profiles. You can also select a profile name to open its details page, or use the **Actions** column to access the available management options.
 
-Additionally, you can set a default invoice profile for each buyer. Setting a default profile means that this profile will be automatically preselected in workflows where you need to choose a profile. For more information, see [Set the default invoice profile](set-a-default-invoice-profile.md).
-
-Note that some invoice profiles are created automatically from purchase order references on existing agreements. You can manage these profiles in the same way as the new profiles you create.
+<div data-with-frame="true"><figure><img src="../../../.gitbook/assets/invoice-profiles.png" alt=""><figcaption><p>Use the <strong>Invoice profiles</strong> tab to add, view, and manage profiles.</p></figcaption></figure></div>
 
 ### Related topics
 
