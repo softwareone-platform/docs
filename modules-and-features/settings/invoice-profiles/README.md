@@ -48,7 +48,7 @@ Invoice profiles are set up at the buyer level and then used by agreements and o
 * You can set one default invoice profile for each buyer. The default is preselected whenever you need to choose a profile, for example, when you place an order. For details on how to set a default profile, see [Set a default invoice profile](set-a-default-invoice-profile.md).&#x20;
 
 {% hint style="info" %}
-Setting a default profile doesn't add it to your existing agreements. If an agreement doesn't have an invoice profile, a **Some information needed** message is displayed on the agreement's details page. New purchases on that agreement are blocked until you assign a profile to the agreement. For details, see [Add or update invoice profile](../../marketplace/agreements/add-or-update-invoice-profile.md).
+Setting a default profile doesn't add it to your existing agreements. If an agreement doesn't have an invoice profile, a message is displayed on the agreement's details page. New purchases on that agreement are blocked until you assign a profile to the agreement. For details, see [Add or update invoice profile](../../marketplace/agreements/add-or-update-invoice-profile.md).
 {% endhint %}
 
 ### Access invoice profile
