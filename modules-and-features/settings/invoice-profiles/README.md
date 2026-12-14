@@ -42,8 +42,9 @@ Invoice profiles allow you to:
 
 Invoice profiles are set up at the buyer level and then used by agreements and orders:
 
-* Profiles belong to buyers. Each buyer can have multiple invoice profiles, allowing you to keep separate references for different departments, cost centers, projects, or billing entities.&#x20;
-* Each agreement uses one profile. The profile assigned to an agreement determines which references appear on that agreement's invoices. You can assign a profile to an agreement, or select one when you place an order. For details on how to assign a profile to an agreement, see [Add or update invoice profile](../../marketplace/agreements/add-or-update-invoice-profile.md).
+* Profiles belong to buyers. Each buyer can have multiple invoice profiles, so you can keep separate references for different departments, cost centers, projects, or billing entities.&#x20;
+* Each agreement uses a single profile. The profile assigned to the agreement determines which references appear on its invoices. You can assign a profile to an agreement, or select one when you place an order. For details on how to assign a profile to an agreement, see [Add or update invoice profile](../../marketplace/agreements/add-or-update-invoice-profile.md).
+* If you have multiple invoice profiles and use different profiles when placing orders in the same invoicing cycle, you won't receive separate invoices for each profile. Instead, your invoice will show the latest purchase order (PO) number from the profile linked to your agreement when the invoice is generated. For details on how invoice profile references appear on your invoices, see [Understand invoice profile references](../../billing/invoices/understand-invoice-profile-references.md).&#x20;
 * Some invoice profiles are created from the purchase order references on existing agreements. You can manage them the same way as profiles you create yourself.
 * You can set one default invoice profile for each buyer. The default is preselected whenever you need to choose a profile, for example, when you place an order. For details on how to set a default profile, see [Set a default invoice profile](set-a-default-invoice-profile.md).&#x20;
 
