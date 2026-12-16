@@ -77,18 +77,3 @@ description: Find answers to some of the commonly asked questions.
 {% content-ref url="im-unable-to-view-the-reserved-instance-data.md" %}
 [im-unable-to-view-the-reserved-instance-data.md](im-unable-to-view-the-reserved-instance-data.md)
 {% endcontent-ref %}
-
-### Analytics and reporting
-
-{% content-ref url="how-do-i-connect-the-microsoft-tenant-for-data-collection.md" %}
-[how-do-i-connect-the-microsoft-tenant-for-data-collection.md](how-do-i-connect-the-microsoft-tenant-for-data-collection.md)
-{% endcontent-ref %}
-
-{% content-ref url="my-365-analytics-report-is-empty.md" %}
-[my-365-analytics-report-is-empty.md](my-365-analytics-report-is-empty.md)
-{% endcontent-ref %}
-
-{% content-ref url="what-data-do-you-collect-for-365-analytics.md" %}
-[what-data-do-you-collect-for-365-analytics.md](what-data-do-you-collect-for-365-analytics.md)
-{% endcontent-ref %}
-
