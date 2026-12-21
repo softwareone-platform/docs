@@ -8,9 +8,11 @@ You can edit a profile at any time, even if existing agreements are using that p
 
 When you change a profile, previously issued invoices don't change. They keep the reference values that were present on the profile when it was generated. However, new invoices display new values.&#x20;
 
-For recurring billing, updated references appear on invoices after the changes are made.&#x20;
+For recurring billing, updated references appear on invoices after you make the changes.&#x20;
 
-Additionally, if the profile is created from an existing agreement and its purchase order number exceeds 20 characters, the complete number is displayed when you open the profile. You must shorten it to 20 characters or fewer before saving the changes.
+### Before you begin
+
+If the profile is created from an existing agreement and its PO number exceeds 20 characters, the full number is displayed when you open the profile. You must shorten it to 20 characters or fewer before saving changes.
 
 ### Edit invoice profile
 
@@ -22,5 +24,5 @@ To edit an invoice profile:
 4. Find the profile you want to edit, then do one of the following:
    * Select the actions icon (**•••**), then select **Edit**.
    * Select the profile name to open its details page, then select **Edit**.
-5. Update the required details in the **General** and **References** steps.
+5. In **Edit invoice profile**, update the required details in the **General** and **References** steps.&#x20;
 6. Select **Save**. Your changes are saved and recorded on the profile's audit trail.
