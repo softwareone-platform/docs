@@ -189,7 +189,3 @@ The MCP server works with AI tools like Antigravity, Cursor, and Claude Desktop.
 Anything related to your SoftwareOne Marketplace data: orders, subscriptions, products, billing, agreements, and more. If you're not sure, just ask "What can you help me with?"
 
 </details>
-
-## Open source & contributing
-
-The server implementation is open source and available on GitHub at [softwareone-platform/mpt-mcp](https://github.com/softwareone-platform/mpt-mcp). We welcome contributions. You can also clone the repository if you prefer to run the server locally or customize it for your needs.

@@ -1230,9 +1230,9 @@
   * [MCP server setup](developer-resources/mcp-server/mcp-server-setup.md)
 * [Additional resources](developer-resources/additional-resources/README.md)
   * [Design system](https://design.platform.softwareone.com/1233aa9e6/p/521ab9-softwareone-design-system)
-  * [Open source](developer-resources/additional-resources/open-source/README.md)
-    * [Contributor license agreement](developer-resources/additional-resources/open-source/contributor-license-agreement.md)
-    * [Third-party licenses](developer-resources/additional-resources/open-source/third-party-licenses.md)
+  * [Contributor license agreement](developer-resources/additional-resources/contributor-license-agreement.md)
+  * [Third-party licenses](developer-resources/additional-resources/third-party-licenses.md)
+  * [Open source](developer-resources/additional-resources/open-source.md)
 
 ## Marketplace Mobile App
 
