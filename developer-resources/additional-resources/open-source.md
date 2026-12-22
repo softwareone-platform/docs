@@ -10,7 +10,7 @@ We're in the process of designing an open-source program. We aim to simplify the
 
 ## GitHub projects
 
-GitHub is where we host all our released open-source code. All our projects are available at [https://github.com/softwareone-platform](https://github.com/softwareone-platform).
+GitHub is where we host all our released open-source code.&#x20;
 
 ## Code of conduct
 
