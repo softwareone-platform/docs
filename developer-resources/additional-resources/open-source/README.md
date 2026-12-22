@@ -10,11 +10,11 @@ We're in the process of designing an open-source program. We aim to simplify the
 
 ## GitHub projects
 
-GitHub is where we host all our released open-source code.&#x20;
+GitHub is where we host all our released open-source code. All our projects are available at <a href="https://github.com/softwareone-platform" target="_blank">https://github.com/softwareone-platform</a>.&#x20;
 
 ## Code of conduct
 
-At SoftwareOne, we truly admire and appreciate the unique ideas, teamwork, and variety of backgrounds, skills, cultures, and personal perspectives of our [open-source](open-source.md) contributors. They make our projects and communities more vibrant and diverse.
+At SoftwareOne, we truly admire and appreciate the unique ideas, teamwork, and variety of backgrounds, skills, cultures, and personal perspectives of our [open-source](./) contributors. They make our projects and communities more vibrant and diverse.
 
 Every person in SoftwareOne's open source projects or communities is treated with dignity and respect, no matter what. Your gender identity, sexual orientation, disabilities, the way you think, how you look, where you come from, how old you are, or your beliefs do not change the way we treat each other.
 
@@ -32,7 +32,7 @@ If you notice someone not being respectful, don't hesitate to discuss the issue 
 
 ### Reporting problems
 
-Unless a specific open source project has its own set of rules, we would like you to share your concerns with us by [contacting support](../../help-and-support/contact-support.md).
+Unless a specific open source project has its own set of rules, we would like you to share your concerns with us by [contacting support](../../../help-and-support/contact-support.md).
 
 Every complaint matters to us, and we promise to investigate every one. Though you might not get a direct response, rest assured, we are investigating. Depending on the situation, our response might vary, from not taking any immediate action to a permanent exit from the project or SoftwareOne-supported forums.
 
